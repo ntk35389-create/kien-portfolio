@@ -137,6 +137,7 @@ function Head($title, $desc, $color, $ogImg) {
 $css
 :root{--accent:$color}
 </style>
+<!--fx--><script>try{if(sessionStorage.getItem('fxNav')){sessionStorage.removeItem('fxNav');document.documentElement.classList.add('fx-enter')}}catch(e){}</script><style>@media(prefers-reduced-motion:no-preference){html.fx-enter::after{content:"";position:fixed;inset:0;z-index:9990;background:#0D060A;pointer-events:none;animation:fxEnter .7s cubic-bezier(.76,0,.24,1) .05s both}}@keyframes fxEnter{to{transform:translateY(-100%)}}</style><script src="assets/fx.js" defer></script><!--/fx-->
 </head>
 "@
 }
